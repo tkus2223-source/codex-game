@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Platformer Quest</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <h1>Platformer Quest</h1>
+      <section class="hud" aria-label="Game heads-up display">
+        <p>Score: <span id="score">0</span></p>
+        <p>Lives: <span id="lives">3</span></p>
+        <p>Time: <span id="timer">60</span>s</p>
+      </section>
+      <canvas id="game" width="960" height="540" aria-label="2D platformer game"></canvas>
+      <p class="controls">
+        Move: <kbd>A</kbd>/<kbd>D</kbd> or <kbd>←</kbd>/<kbd>→</kbd> · Jump: <kbd>Space</kbd>/<kbd>W</kbd>/<kbd>↑</kbd> · Restart: <kbd>R</kbd>
+      </p>
+      <p id="message" class="message" role="status" aria-live="polite"></p>
+    </main>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
